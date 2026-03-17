@@ -1,6 +1,6 @@
 const TRANSLATIONS = {
   en: {
-    install: "Install on Chrome", viewSource: "View on GitHub",
+    install: "Install on Chrome",
     badge: "Chrome Extension · Manifest V3",
     heroTitle: "Sweep Domain Cookies in One Click",
     heroSub: "Type a domain, instantly clear all its cookies.\nPerfect for debugging, privacy, and fixing login issues.",
@@ -37,7 +37,7 @@ const TRANSLATIONS = {
     ctaSub: "Free and takes 10 seconds to install.",
   },
   zh: {
-    install: "安装到 Chrome", viewSource: "在 GitHub 查看",
+    install: "安装到 Chrome",
     badge: "Chrome 扩展 · Manifest V3",
     heroTitle: "一键清除域名 Cookie",
     heroSub: "输入域名，立即清除所有相关 Cookie。\n调试、隐私保护、解决登录异常，全搞定。",
