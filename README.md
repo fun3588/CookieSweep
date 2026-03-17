@@ -6,7 +6,9 @@ CookieSweep 是一款 Chrome 浏览器扩展，可以一键清除指定域名的
 
 **注意**: 此仓库仅用于存放 GitHub Pages 文档页面，并非开源软件。
 
-- 🌐 **官方网站**: https://fun3588.github.io/CookieSweep/
+- 🌐 **官方网站**: 
+  - GitHub Pages: https://fun3588.github.io/CookieSweep/
+  - 国内镜像：https://cookiesweep.drx.ac.cn/
 - 📦 **Chrome 应用商店**: [安装扩展](https://chrome.google.com/webstore)
 - 🔒 **隐私政策**: [查看 privacy.html](privacy.html)
 
